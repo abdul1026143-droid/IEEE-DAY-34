@@ -217,3 +217,229 @@ a {
     padding: 60px 6%;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    z-index: 101;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 0;
+    background: #0d1427;
+    z-index: 100;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .mobile-cta {
+    display: block;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FAQ SECTION */
+
+.faq-section {
+  padding: 80px 8%;
+  background: #0d1427;
+  color: white;
+}
+
+.faq-section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 15px;
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 17px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-question span {
+  color: #2abd83;
+  font-size: 25px;
+}
+
+.faq-answer {
+  padding: 0 20px 20px;
+  color: #b5bdcc;
+  line-height: 1.7;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* fratures section/ */
+.feature-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #2abd83;
+  border-color: #2abd83;
+  color: #0d1427;
+}
+
+
+
+
+
+
+
+
+
+
+/* submitform */
+
+.contact-section {
+  padding: 80px 8%;
+  background: #101a30;
+  color: white;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.contact-section form {
+  max-width: 600px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+  padding: 15px;
+  border: 1px solid #34435d;
+  border-radius: 8px;
+  background: #0d1427;
+  color: white;
+  font: inherit;
+}
+
+.contact-section textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-section button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2abd83;
+  color: #0d1427;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-section button:hover {
+  opacity: 0.85;
+}

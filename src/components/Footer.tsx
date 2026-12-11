@@ -1,7 +1,10 @@
+
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2026 ReactLearn. All rights reserved.</p>
+      <h2>✦ NexaFlow</h2>
+      <p>Helping teams work smarter every day.</p>
+      <p>© 2026 NexaFlow. All rights reserved.</p>
     </footer>
   );
 }

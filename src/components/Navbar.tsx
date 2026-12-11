@@ -1,16 +1,59 @@
 
+import { useState } from "react";
+
 function Navbar() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  function closeMenu() {
+    setMenuOpen(false);
+  }
+
   return (
     <nav className="navbar">
-      <a href="#" className="brand">✦ NexaFlow</a>
-      <div className="nav-links">
-        <a href="#features">Features</a>
-        <a href="#statistics">Statistics</a>
-        <a href="#testimonials">Testimonials</a>
+
+      {/* Brand */}
+      <a href="#" className="brand" onClick={closeMenu}>
+        ✦ NexaFlow
+      </a>
+
+      {/* Mobile Menu Button */}
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        {menuOpen ? "✕" : "☰"}
+      </button>
+
+      {/* Navigation Links */}
+      <div className={`nav-links ${menuOpen ? "active" : ""}`}>
+
+        <a href="#features" onClick={closeMenu}>
+          Features
+        </a>
+
+        <a href="#statistics" onClick={closeMenu}>
+          Statistics
+        </a>
+
+        <a href="#testimonials" onClick={closeMenu}>
+          Testimonials
+        </a>
+
+        <a href="#contact" className="mobile-cta" onClick={closeMenu}>
+          Get Started
+        </a>
+
       </div>
-      <a href="#contact" className="nav-cta">Get Started</a>
+
+      {/* Desktop CTA */}
+      <a href="#contact" className="nav-cta">
+        Get Started
+      </a>
+
     </nav>
   );
 }
 
 export default Navbar;
+

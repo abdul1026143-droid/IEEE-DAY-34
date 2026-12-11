@@ -1,4 +1,7 @@
 
+
+import ContactForm from "./components/ContactForm";
+import FAQAccordion from "./components/FAQAccordion";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import FeaturesSection from "./components/FeaturesSection";
@@ -31,7 +34,10 @@ function App() {
       </section>
 
       <TestimonialsSection />
+      
+      <FAQAccordion />
       <CallToAction />
+      <ContactForm/>
       <Footer />
     </>
   );

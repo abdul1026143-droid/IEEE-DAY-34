@@ -1,11 +1,11 @@
 
 export const features = [
-  { id: 1, icon: "⚡", title: "Fast Workflow", description: "Complete your tasks faster with smart automation." },
-  { id: 2, icon: "📊", title: "Analytics", description: "Understand your performance with useful insights." },
-  { id: 3, icon: "🔒", title: "Security", description: "Keep your important information protected." },
-  { id: 4, icon: "🤝", title: "Teamwork", description: "Work together with your entire team." },
-  { id: 5, icon: "☁️", title: "Cloud Storage", description: "Access your work from anywhere." },
-  { id: 6, icon: "🎯", title: "Productivity", description: "Stay focused on your important goals." }
+  { id: 1, icon: "⚡", title: "Fast Workflow", description: "Complete your tasks faster with smart automation."  ,  category: "Performance"},
+  { id: 2, icon: "📊", title: "Analytics", description: "Understand your performance with useful insights."  ,    category: "Analytics"                 },
+  { id: 3, icon: "🔒", title: "Security", description: "Keep your important information protected.",    category: "Security" },
+  { id: 4, icon: "🤝", title: "Teamwork", description: "Work together with your entire team.",    category: "Performance" },
+  { id: 5, icon: "☁️", title: "Cloud Storage", description: "Access your work from anywhere." ,    category: "Analytics"},
+  { id: 6, icon: "🎯", title: "Productivity", description: "Stay focused on your important goals." ,    category: "Security"}
 ];
 
 export const statistics = [
